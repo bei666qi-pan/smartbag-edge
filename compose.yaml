@@ -1,0 +1,14 @@
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "127.0.0.1:6379:6379"
+  broker:
+    profiles: [iot]
+    build: ./web/broker
+    ports:
+      - "127.0.0.1:1883:1883"
+      - "127.0.0.1:9001:9001"
+    env_file:
+      - path: ./web/broker/.env
+        required: false

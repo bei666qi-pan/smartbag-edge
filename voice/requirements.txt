@@ -1,0 +1,7 @@
+numpy>=1.26,<2
+ollama>=0.5,<1
+sherpa-onnx==1.13.2
+paho-mqtt>=2,<3
+soundfile>=0.12,<1
+openai>=1.55,<3
+psutil>=5.9,<8
